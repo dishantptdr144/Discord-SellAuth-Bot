@@ -24,6 +24,20 @@ A Discord bot for interacting with SellAuth stores directly from Discord.
 
 ---
 
+## 📜 Commands
+
+| Command                                       | Description                    |
+| --------------------------------------------- | ------------------------------ |
+| `.products`                                   | Fetch all available products   |
+| `.shop`                                       | Fetch shop information         |
+| `.wallet`                                     | Fetch SellAuth account balance |
+| `.analytics`                                  | View shop analytics            |
+| `.coupons <coupon_id>`                        | Check coupon details           |
+| `.invoice <invoice_id>`                       | Fetch invoice information      |
+| `.checkout <product_name> <email> <quantity>` | Purchase a product             |
+
+---
+
 ## 📂 Modules
 
 | File               | Description             |
