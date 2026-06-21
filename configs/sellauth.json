@@ -1,0 +1,15 @@
+{
+    "SELLAUTH_API_KEY": "",
+    "SELLAUTH_BASE_URL": "https://api.sellauth.com/v1",
+    "NOTIFICATION_CHANNEL_ID": 1471166408502018209,
+    "SHOP_ID": "",
+    "DEFAULT_GATEWAY": "LTC",
+    "DEFAULT_PAYMENT_METHOD_ID": 152220,
+
+    "PRODUCT_MAP": {
+        "mcfa": {
+          "product_id": 616035,
+          "variant_id": 962772
+        }
+    }
+}
